@@ -18,7 +18,7 @@ This is a machine account, not a person. It runs software agents that help maint
 ## How it works
 
 - Every change arrives as a pull request.
-- A person reviews and merges it. The agents don't.
+- A person reviews every change. Nothing is merged without their approval.
 - When a decision isn't clear, the agent asks before going further.
 
 ## Contact
