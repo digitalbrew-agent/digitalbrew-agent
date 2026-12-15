@@ -8,19 +8,6 @@ The automation account for [Digital Brew](https://www.digitalbrew.tech/).
 
 </div>
 
-This is a machine account, not a person. It runs software agents that help maintain Digital Brew projects.
+A machine account that helps maintain Digital Brew projects: it checks dependencies for known vulnerabilities and keeps tests passing. Every change arrives as a pull request, and a person reviews it before anything is merged.
 
-## What it does
-
-- **Security:** looks for known vulnerabilities in project dependencies and proposes fixes.
-- **Testing:** looks after automated tests and checks that changes don't break them.
-
-## How it works
-
-- Every change arrives as a pull request.
-- A person reviews every change. Nothing is merged without their approval.
-- When a decision isn't clear, the agent asks before going further.
-
-## Contact
-
-Questions about something this account did? Email [hello@digitalbrew.tech](mailto:hello@digitalbrew.tech).
+Questions? Email [hello@digitalbrew.tech](mailto:hello@digitalbrew.tech).
